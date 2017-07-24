@@ -4,7 +4,7 @@
 * Сериализация выполняется в формате JSON.
 
 
-<hr/>
+&nbsp;
 
 
 #### Расширения могут отправлять в Laitis запросы следующих типов из перечисления <a href="Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ApiRequestType.cs">`ApiRequestType`</a>:
@@ -17,7 +17,7 @@
 * список возможностей будет расширятся в следующих обновлениях
 
 
-<hr/>
+&nbsp;
 
 
 #### Действия, которые можно отправить в Laitis и их параметры, из перечисления <a href="Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ActionType.cs">`ActionType`</a>:
@@ -58,7 +58,7 @@
 * список действий будет расширятся в следующих обновлениях
 
 
-<hr/>
+&nbsp;
 
 
 #### Laitis поддерживает два типа расширений:

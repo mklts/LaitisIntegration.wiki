@@ -1,4 +1,4 @@
-#### запросы из перечисления <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ApiRequestType.cs">`ApiRequestType`</a>:
+#### Запросы из перечисления <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ApiRequestType.cs">`ApiRequestType`</a>:
 
 №  | Название | Описание
 -- | -------- | --------

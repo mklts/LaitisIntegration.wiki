@@ -19,6 +19,6 @@
 Распространяются самостоятельно создателем | Laitis их распространяет(будет распространять) через внутренний магазин расширений
 Создатель Laitis не несет ответственности за расширение и его работоспособность | Создатель Laitis лично проверяет расширения перед одобрением их в магазин на добросовестность и работоспособность и несет репутационную ответственность
 Требуют усилий на подключение/перенос контрактов, сериализацию и интеграцию | Требуют минимальных усилий на разработку
-Пример в проекте Laitis.ExternalExtensionExample | Пример в проекте Laitis.InternalExtensionExample
+Пример в проекте <a href="https://github.com/Mikolaytis/LaitisIntegration/tree/master/Laitis.ExternalExtensionExample">Laitis.ExternalExtensionExample</a> | Пример в проекте <a href="https://github.com/Mikolaytis/LaitisIntegration/tree/master/Laitis.InternalExtensionExample">Laitis.InternalExtensionExample</a>
 
 

@@ -5,7 +5,7 @@
 `0`  | OpenFile | Открыть файл или программу | `string` Путь к файлу<br/> `string` Параметры запуска
 `1`  | CloseApp | Завершить процесс | `string` Имя процесса<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/CloseAppBehaviour.cs">`CloseAppBehaviour`</a> Тип закрытия процесса
 `2`  | Hotkeys | Нажать сочетание клавиш | `string` Сочетания клавиш (<a href="https://msdn.microsoft.com/ru-ru/library/system.windows.forms.keys(v=vs.110).aspx">подробнее</a>)<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ButtonAction.cs">`ButtonAction`</a> Тип нажатия
-`3`  | MouseMove | Переместить курсор | `int` X<br/> `int` Y<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/MouseMoveKind.cs">`MouseMoveKind`</a> Тип передвижения
+`3`  | MouseMove | Переместить курсор | `int` X<br/> `int` Y<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/MouseMoveType.cs">`MouseMoveType`</a> Тип передвижения
 `4`  | Say | Произнести/Сказать | `string` Строка, которую надо произнести
 `5`  | Type | Напечатать | `string` Строка, которую надо ввести
 `6`  | PlayAudio | Проиграть аудио/звук | `string` путь к аудио файлу
@@ -31,6 +31,7 @@
 `26` | Else | Часть условного оператора, Иначе | -
 `27` | EndIf | Часть условного оператора, Конец Если | -
 `28` | Comment | Комментарий. Ничего не делает. | `string` Комментарий
+`29` | MouseScroll | Прокрутить колесо мыши | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/MouseScrollType.cs">`MouseScrollType`</a> Тип прокрутки <br/> `int` значение
 
 * все типы параметров перечислений конвертируются в число, а потом в строку
 * остальные типы параметров конвертируются в строку

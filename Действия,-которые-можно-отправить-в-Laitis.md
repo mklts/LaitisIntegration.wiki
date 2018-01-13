@@ -32,6 +32,9 @@
 `27` | EndIf | Часть условного оператора, Конец Если | -
 `28` | Comment | Комментарий. Ничего не делает. | `string` Комментарий
 `29` | MouseScroll | Прокрутить колесо мыши | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/MouseScrollType.cs">`MouseScrollType`</a> Тип прокрутки <br/> `int` значение
+`30` | TogglePackActivity | Вкл/Выкл коллекцию | `string` Имя коллекции<br/><a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/StateSwitchingAction.cs">`StateSwitchingAction`</a> Вкл/Выкл/Переключить
+`31` | RandomActionBlock | Начало блока случайной команды | -
+`32` | Loop | Цикл | `int` Количество выполнений
 
 * все типы параметров перечислений конвертируются в число, а потом в строку
 * остальные типы параметров конвертируются в строку

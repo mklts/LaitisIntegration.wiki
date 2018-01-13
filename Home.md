@@ -1,6 +1,6 @@
 Hello everyone, here I will try to describe in detail everything that relates to integration with Laitis and answer in advance possible questions.
 
-Most integration cases can be solved by creating commands, the other cases are solved by creating [[Laitis Extensions|Расширения для Laitis]]. 
+Most integration cases can be solved by creating commands, the other cases are solved by creating [[Laitis Extensions|Extensions for Laitis]]. 
 
 
 

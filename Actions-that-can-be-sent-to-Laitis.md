@@ -1,6 +1,6 @@
 #### Actions of enum <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ActionType.cs">`ActionType`</a>:
 
-№  | Name | Description | Parameters
+No. | Name | Description | Parameters
 -- | -------- | -------- | ---------
 `0`  | OpenFile | Open file or app | `string` File path<br/> `string` Command line arguments
 `1`  | CloseApp | Close process | `string` Process Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/CloseAppBehaviour.cs">`CloseAppBehaviour`</a> Process closing type

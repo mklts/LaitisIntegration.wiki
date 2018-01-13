@@ -1,6 +1,6 @@
 #### Действия из перечисления <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ActionType.cs">`ActionType`</a>:
 
-No. | Название | Описание | Параметры
+№ | Название | Описание | Параметры
 -- | -------- | -------- | ---------
 `0`  | OpenFile | Открыть файл или программу | `string` Путь к файлу<br/> `string` Параметры запуска
 `1`  | CloseApp | Завершить процесс | `string` Имя процесса<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/CloseAppBehaviour.cs">`CloseAppBehaviour`</a> Тип закрытия процесса

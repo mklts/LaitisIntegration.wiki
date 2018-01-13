@@ -1,71 +1,70 @@
-Всем привет, здесь я постараюсь подробно описать все, что касается интеграции с Laitis и заранее ответить на возможные вопросы.
+Hello everyone, here I will try to describe in detail everything that relates to integration with Laitis and answer in advance possible questions.
 
-Большинство кейсов интеграции можно решить с помощью создания команд, остальные кейсы решаются созданием [[расширения для Laitis|Расширения для Laitis]]. 
-
-
-
-# Типовые кейсы:
-
-### У меня умный дом и я хочу, чтобы при команде "Включить лампу", включалась лампа у меня в гостинной.
-
-* Если умный дом имеет веб-интерфейс и может принимать веб-запросы - создайте команду `Включить лампу` которая выполнит HTTP запрос на сервер умного дома (подробнее в статье "[[Сервер обрабатывающий веб запросы от Laitis]]").
-* Если умный дом не может получать команды через HTTP и вы знаете C# - напишите простое расширение, на основе примера.
-* Если не знаете C# - напишите простую программу/скрипт на любом языке, который при запуске будет отправлять команду в умный дом в удобном вам формате. В Laitis создайте команду, которая будет запускать вашу программу или скрипт.
+Most integration cases can be solved by creating commands, the other cases are solved by creating [[Laitis Extensions|Расширения для Laitis]]. 
 
 
-### Я владелец сети по доставке пиццы и хочу, чтобы можно было заказать пиццу сказав пару команд в Laitis.
 
-* Если у вас есть веб-сайт по заказу пиццы - можно покрыть веб-сайт командами управления и создать коллекцию (подробнее в статье "[[Как создавать команды управления веб-сайтами в Laitis]]").
+# Typical cases:
 
-* Если вы хотите сначала спросить у пользователя: Какую пиццу хочешь? Куда везти? и т.п., насоздавайте команд, которые выпытывают всю информацию и складируют ее в пользовательские переменные, и при команде `Подтвердить заказ` можно отправить HTTP запрос или открыть веб-сайт с параметрами заказа в ссылке (подробнее в статье "[[Как создавать последовательные команды в Laitis]]").
+### I have a smart house and I want to turn on a lamp in my living room using voice command.
 
-
-### Я хочу провести социальный эксперимент и попросить пользователей Laitis ответить на несколько вопросов устно.
-
-* Читайте статью "[[Как создавать последовательные команды в Laitis]]".
+* If the smart house has a web interface and can accept web requests - create the command `Enable the lamp` which will execute the HTTP request to the smart home server (for details see the article" [[Server that processing Web requests from Laitis] ").
+* If the smart house can not receive commands via HTTP and you know C# - write a simple extension, based on the example.
+* If you do not know C# - write a simple program/script in any language, which will send a command to a smart house at startup in a format convenient for you. In Laitis, create a command that will run your program or script.
 
 
-### У меня сервис, и он оповещает о особо важных событиях. Я хочу, чтобы они произносились c помощью голоса через Laitis.
+### I own a pizza delivery network and I want to order a pizza by executing some voice commands over Laitis.
 
-Создайте [[расширение для Laitis|Расширения для Laitis]], которое будет:
-* отправлять в Laitis действия сказать/произнести 
-* отправлять в Laitis фразы, как будто их сказал пользователь в микрофон, а со стороны Laitis создайте команды на эти фразы.
+* If you have a website for ordering pizza - you can cover the website with management voice commands and create a collection (for details see the article "[[How to create website management commands in Laitis]").
 
-
-### Я являюсь создателем 3D игры для ПК и хочу, чтобы в нее можно было полноценно играть c помощью голоса через Laitis.
-
-* Создайте коллекцию команд для вашей игры в Laitis, отправляйте в игру сочетания клавиш или сразу голосовые команды через HTTP протокол.
-* Ваша игры может работать, как [[внешнее расширение|Расширения для Laitis]] и отправлять в Laitis различные действия, когда в игре что-то происходит.
-* Можно написать отдельное [[расширение для Laitis|Расширения для Laitis]], которое будет нативно общаться с игрой и отправлять действия в Laitis, когда в игре что-то происходит
+* If you want to ask the user first: What kind of pizza do you want? Where to deliver? and so on, create commands that extract all the information and store it in user variables, and with the command `Confirm order`, you can send an HTTP request or open a web site with order parameters in the link (for details see the article" [[How to create consecutive commands in Laitis]] ").
 
 
-### Я создатель веб-сайта и хочу, чтобы его можно было полноценно серфить c помощью голоса через Laitis.
+### I want to conduct a social experiment and ask the users of Laitis to answer several questions verbally.
 
-* Покройте веб-сайт командами управления и создайте коллекцию вашего сайта (подробнее в статье "[[Как создавать команды управления веб-сайтами в Laitis]]").
-
-
-### Я разработчик новой системы управления на предприятии и хочу, чтобы бабушки, плохо знающие компьютер, могли общаться с ним на родном языке.
-
-* Вы можете создать коллекцию команд в Laitis, в которой будут команды управления вашей системой управления. Если у вас программа для Windows - отправляйте в программу сочетания клавиш или сразу голосовые команды через HTTP протокол. Если не программа, а веб-сайт, читайте статью "[[Как создавать команды управления веб-сайтами в Laitis]]".
-* Ваша программа может работать, как [[внешнее расширение|Расширения для Laitis]] и отправлять в Laitis различные действия, когда в игре что-то происходит.
-* Можно написать отдельное [[расширение для Laitis|Расширения для Laitis]], которое будет нативно общаться с программой и отправлять действия в Laitis, когда в игре что-то происходит
+* Read the article "[[How to create consecutive commands in Laitis]]".
 
 
-### Я предприниматель и хочу заполонить город терминалами на Windows для детей с играми и конкурсами.
+### I have a service, and it notifies about especially important events. I want them to be pronounced via Laitis.
 
-* Ваша программа может работать, как [[внешнее расширение|Расширения для Laitis]] и отправлять в Laitis различные действия, когда в игре что-то происходит.
-* Можно написать отдельное [[расширение для Laitis|Расширения для Laitis]], которое будет нативно общаться с программой и отправлять действия в Laitis, когда в игре что-то происходит
+Create an [[extension for Laitis | Extensions for Laitis]] which will be:
+* Send to Laitis actions to say/pronounce
+* Send to Laitis phrases, as if they were told by the user in the microphone, and on the part of Laitis, create commands for these phrases.
 
 
-### Я хочу создать приложение на Android/iOS, которое будет с помощью Siri/Ok Google/Bigsbi отправлять команды в Laitis, и таким образом управлять компьютером через телефон с дистанции.
+### I am the creator of 3D games for PCs and I want to be able to fully play it using voice through Laitis.
 
-* Помимо программы на телефон вам надо разработать [[расширение для Laitis|Расширения для Laitis]], которое будет работать со стороны ПК и принимать запросы от приложения на телефоне. Расширение будет отправлять эти запросы в Laitis. 
+* Create a collection of commands for your game in Laitis, send to the game keyboard shortcuts or immediately voice commands through the HTTP protocol.
+* Your games can work like [[external extension | Extensions for Laitis]] and send to Laitis various actions when something happens in the game.
+* You can write a single [[extension for Laitis | Extensions for Laitis]], which will interact with the game and send actions to Laitis, when something happens in the game
 
-### Я хочу написать расширения для Laitis на С#, чтобы в Laitis отправлялись события из другой программы или игры.
 
-* Создайте [[расширение для Laitis|Расширения для Laitis]], которое будет читать логи программы или игры, или напрямую принимать сообщения из игры и на основе их отправлять в Laitis команды.
+### I'm the creator of the website and I want it to be fully surfed with voice via Laitis.
 
-### Я не знаю C#, но хочу расширить функционал Laitis, написав расширение на том языке, который я знаю.
+* Cover the website with management voice commands and create a collection of your site (for details see "[[How to create website management commands in Laitis]]").
 
-* Создайте [[внешнее расширение для Laitis|Расширения для Laitis]].
 
+### I am a developer of a new management system in the enterprise and I want my grandmothers, who do not know the computer well, to communicate with him in their native language.
+
+* You can create a collection of commands in Laitis, in which there will be commands to manage your management system. If you have a program for Windows - send shortcuts or just voice commands to the program via the HTTP protocol. If not the program, but the website, read the article "[[How to create website management commands in Laitis]]".
+* Your program can work like [[external extension | Extensions for Laitis]] and send to Laitis various actions when something happens in the game.
+* You can write a single [[extension for Laitis | Extensions for Laitis]], which will interact with the program and send actions to Laitis, when something happens in the game
+
+
+### I am an entrepreneur and I want to flood the city with terminals on Windows for children with games and contests.
+
+* Your program can work like [[external extension | Extensions for Laitis]] and send to Laitis various actions when something happens in the game.
+* You can write a single [[extension for Laitis | Extensions for Laitis]], which will interact with the program and send actions to Laitis, when something happens in the game
+
+
+### I want to create an application on Android/iOS that will use Siri/Ok Google/Bigsbi to send commands to Laitis, and  control the computer through the phone from a distance.
+
+* In addition to the phone program, you need to develop [[an extension for Laitis | Extensions for Laitis]] that will work from the PC and receive requests from the application on the phone. The extension will send these requests to Laitis.
+
+### I want to write extensions for Laitis on C# so that events from another program or game are sent to Laitis.
+
+* Create an [[extension for Laitis | Extensions for Laitis]] that will read the program's logs or games, or directly receive messages from the game and based on their send to the Laitis team.
+
+### I do not know C#, but I want to extend the functionality of Laitis by writing an extension in the language that I know.
+
+* Create [[external extension for Laitis | Extensions for Laitis]].

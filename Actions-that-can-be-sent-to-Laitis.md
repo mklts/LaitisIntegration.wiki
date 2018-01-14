@@ -20,7 +20,7 @@ No. | Name | Description | Parameters
 `15` | SetUserVariable | Set User variable value | `string` Variable name<br/> `string` Value
 `16` | IfVariableValue | Condition, If variable value equals | `string` Variable Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/VariableOperator.cs">`VariableOperator`</a> Comparison type<br/> `string` Value
 `17` | IfWebsiteNavValue | Condition, If website navigation is focused on element with selector | `string` CSS selector
-`18` | ShowWindow | Show/Hide/Minimize/Maximize process main window | `string` Process Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ShowWindowCommandType.cs">`ShowWindowCommandType`</a> Window State
+`18` | ShowWindow | Show/ Hide/ Minimize/ Maximize process main window | `string` Process Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ShowWindowCommandType.cs">`ShowWindowCommandType`</a> Window State
 `19` | WebPageFocus | Move focus on a webpage element | `string` CSS selector
 `20` | WebPageClick | Click on webpage element | `string` CSS selector
 `21` | WebPageRead | Read text value of webpage element | `string` CSS selector

@@ -15,7 +15,7 @@ Most integration cases can be solved by creating commands, the other cases are s
 
 ### I own a pizza delivery network and I want to order a pizza by executing some voice commands over Laitis.
 
-* If you have a website for ordering pizza - you can cover the website with management voice commands and create a collection (for details see the article "[[How to create website management commands in Laitis]").
+* If you have a website for ordering pizza - you can cover the website with management voice commands and create a collection (for details see the article "[[How to Create Website Management Voice Commands in Laitis]").
 
 * If you want to ask the user first: What kind of pizza do you want? Where to deliver? and so on, create commands that extract all the information and store it in user variables, and with the command `Confirm order`, you can send an HTTP request or open a web site with order parameters in the link (for details see the article" [[How to create consecutive commands in Laitis]] ").
 
@@ -41,12 +41,12 @@ Create an [[extension for Laitis | Extensions for Laitis]] which will be:
 
 ### I'm the creator of the website and I want it to be fully surfed with voice via Laitis.
 
-* Cover the website with management voice commands and create a collection of your site (for details see "[[How to create website management commands in Laitis]]").
+* Cover the website with management voice commands and create a collection of your site (for details see "[[How to Create Website Management Voice Commands in Laitis]]").
 
 
 ### I am a developer of a new management system in the enterprise and I want my grandmothers, who do not know the computer well, to communicate with him in their native language.
 
-* You can create a collection of commands in Laitis, in which there will be commands to manage your management system. If you have a program for Windows - send shortcuts or just voice commands to the program via the HTTP protocol. If not the program, but the website, read the article "[[How to create website management commands in Laitis]]".
+* You can create a collection of commands in Laitis, in which there will be commands to manage your management system. If you have a program for Windows - send shortcuts or just voice commands to the program via the HTTP protocol. If not the program, but the website, read the article "[[How to Create Website Management Voice Commands in Laitis]]".
 * Your program can work like [[external extension | Extensions for Laitis]] and send to Laitis various actions when something happens in the game.
 * You can write a single [[extension for Laitis | Extensions for Laitis]], which will interact with the program and send actions to Laitis, when something happens in the game
 

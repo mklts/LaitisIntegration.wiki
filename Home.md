@@ -8,14 +8,14 @@ Most integration cases can be solved by creating commands, the other cases are s
 
 ### I have a smart house and I want to turn on a lamp in my living room using voice command.
 
-* If the smart house has a web interface and can accept web requests - create the command `Enable the lamp` which will execute the HTTP request to the smart home server (for details see the article" [[Server that processing Web requests from Laitis] ").
+* If the smart house has a web interface and can accept web requests - create the command `Enable the lamp` which will execute the HTTP request to the smart home server (for details see the article" [[Server that processing web requests from Laitis]] ").
 * If the smart house can not receive commands via HTTP and you know C# - write a simple extension, based on the example.
 * If you do not know C# - write a simple program/script in any language, which will send a command to a smart house at startup in a format convenient for you. In Laitis, create a command that will run your program or script.
 
 
 ### I own a pizza delivery network and I want to order a pizza by executing some voice commands over Laitis.
 
-* If you have a website for ordering pizza - you can cover the website with management voice commands and create a collection (for details see the article "[[How to Create Website Management Voice Commands in Laitis]").
+* If you have a website for ordering pizza - you can cover the website with management voice commands and create a collection (for details see the article "[[How to Create Website Management Voice Commands in Laitis]]").
 
 * If you want to ask the user first: What kind of pizza do you want? Where to deliver? and so on, create commands that extract all the information and store it in user variables, and with the command `Confirm order`, you can send an HTTP request or open a web site with order parameters in the link (for details see the article" [[How to create consecutive commands in Laitis]] ").
 

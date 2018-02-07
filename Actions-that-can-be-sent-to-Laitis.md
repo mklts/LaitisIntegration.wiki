@@ -17,7 +17,7 @@ No. | Name | Description | Parameters
 `12` | IfWebsiteSelected | Condition, If active browser website is | `string` URL part
 `13` | MouseButton | Press mouse button | <a href="https://msdn.microsoft.com/ru-ru/library/system.windows.input.mousebutton(v=vs.110).aspx">`System.Windows.Input.MouseButton`</a> Mouse button<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ButtonAction.cs">`ButtonAction`</a> Button action type
 `14` | HttpWebRequest | Send HTTP request | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/HttpWebRequestMethod.cs">`HttpWebRequestMethod`</a> HTTP Request Type<br/> `string` URL
-`15` | SetUserVariable | Set User variable value | `string` Variable name<br/> `string` Value
+`15` | SetVariableValue | Set User variable value | `string` Variable name<br/> `string` Value<br/><a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ArithmeticOperation.cs">`ArithmeticOperation`</a> Arithmetic Operation (can be blank)<br/> `string` operand (blank, if operation blank)
 `16` | IfVariableValue | Condition, If variable value equals | `string` Variable Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/VariableOperator.cs">`VariableOperator`</a> Comparison type<br/> `string` Value
 `17` | IfWebsiteNavValue | Condition, If website navigation is focused on element with selector | `string` CSS selector
 `18` | ShowWindow | Show/ Hide/ Minimize/ Maximize process main window | `string` Process Name<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ShowWindowCommandType.cs">`ShowWindowCommandType`</a> Window State
@@ -35,6 +35,11 @@ No. | Name | Description | Parameters
 `30` | TogglePackActivity | On/Off Pack | `string` Pack name<br/><a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/StateSwitchingAction.cs">`StateSwitchingAction`</a> On/Off/Switch
 `31` | RandomActionBlock | Beginning of random action block | -
 `32` | Loop | Loop Action block | `int` Loop executions count
+`33` | JetAim | Run Cursor Jet Aim Feature | `string` default digits(can be blank)
+`34` | BatchScript | Execute .bat script | `string` script
+`35` | VariableReplace | String replace in variable value | `string` from<br/>`string` to
+`36` | WaitNextCommand | Wait next user phrase | `string` Variable name, in which user phrase will be set
+`37` | ScheduleEvent | Schedule Event | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ScheduleEventType.cs">`ScheduleEventType`</a> At/After<br/>`string` DateTime/TimeSpan
 
 * All enum type parameters are converted to a number, and then to a string
 * other types of parameters are converted into a string

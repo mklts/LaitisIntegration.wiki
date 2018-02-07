@@ -38,61 +38,25 @@
 
 Create a new collection of commands "Order pizza".
 
-Add the first command, which changes the variable `{OrderStep}`, thereby activating the next question.
-
 Voice commands | Actions
 -------------- | --------
 I want pizza | _Say:_ "Okay, Which one?"
-Order pizza | _Set the value of the variable:_ `{OrderStep}` = "1"
-
-&nbsp;
-
-The second command will only work when `{OrderStep}` = "1" and will take whatever the user says.
-
-Voice commands | Actions
------------------ | --------
-`{words}` | _If the value of the variable:_ `{OrderStep}` is "1"
-&nbsp; | _Set the value of the variable:_ `{OrderDetails}` = `{words}`
-&nbsp; | _Set the value of the variable:_ `{OrderStep}` = "2"
+Order pizza | _Wait Next Command:_ `{OrderDetails}`
 &nbsp; | _Say:_ "Want something else?"
-
-&nbsp;
-
-The third, fourth and fifth teams are similar to the second.
-
-Voice commands | Actions
------------------ | --------
-`{words}` | _If the value of the variable:_ `{OrderStep}` equals "2"
-&nbsp; | _Set the value of the variable:_ `{OrderAdditionalDetails}` = `{words}`
-&nbsp; | _Set the value of the variable:_ `{OrderStep}` = "3"
+&nbsp; | _Wait Next Command:_ `{OrderAdditionalDetails}`
 &nbsp; | _Say:_ "Where to deliver?"
-
-
-
-Voice commands | Actions
------------------ | --------
-`{words}` | _If the value of the variable:_ `{OrderStep}` equals "3"
-&nbsp; | _Set the value of the variable:_ `{OrderAddress}` = `{words}`
-&nbsp; | _Set the value of the variable:_ `{OrderStep}` = "4"
+&nbsp; | _Wait Next Command:_ `{OrderAddress}`
 &nbsp; | _Say:_ "Your phone number?"
-
-
-
-Voice commands | Actions
------------------ | --------
-`{words}` | _If the value of the variable:_ `{OrderStep}` equals "4"
-&nbsp; | _Set the value of the variable:_ `{OrderPhone}` = `{words}`
-&nbsp; | _Set the value of the variable:_ `{OrderStep}` = "5"
-&nbsp; | _Say:_ "To confirm the order, say "Confirm""
-
-&nbsp;
+&nbsp; | _Wait Next Command:_ `{OrderPhone}`
+&nbsp; | _Say:_ "To confirm the order, say "Confirm". To cancel order say "Cancel""
+&nbsp; | _Set the value of the variable:_ `{IsOrderSet}` = "Yes"
 
 If you want to open a website, add this command.
 
 Voice commands | Actions
 ----------------- | --------
-Confirm | _If the value of the variable:_ `{OrderStep}` equals "5"
-Confirm the order | _Set the value of the variable:_ `{OrderStep}` = "0"
+Confirm | _If the value of the variable:_ `{IsOrderSet}` equals "Yes"
+Confirm the order | _Set the value of the variable:_ `{IsOrderSet}` = "No"
 &nbsp; | _Open the website:_ https&#58;//mypizza.ru/orderpizza?order=`{OrderDetails}` &additionalorder=`{OrderAdditionalDetails}` &address=`{OderAddress}` &phone=`{OrderPhone}`
 &nbsp; | _Say:_ "Order accepted"
 
@@ -102,8 +66,8 @@ If you want to send a quiet request, then this one.
 
 Voice commands | Actions
 ----------------- | --------
-Confirm | _If the value of the variable:_ `{OrderStep}` equals "5"
-Confirm the order | _Set the value of the variable:_ `{Order stage}` = "0"
+Confirm | _If the value of the variable:_ `{IsOrderSet}` equals "Yes"
+Confirm the order | _Set the value of the variable:_ `{IsOrderSet}` = "No"
 &nbsp; | _Submit web request:_ "POST" https&#58;//mypizza.ru/orderpizza?order=`{OrderDetails}` &additionalorder=`{OrderAdditionalDetails}` &address=`{OderAddress}` &phone=`{OrderPhone}`
 &nbsp; | _Say:_ "Order accepted"
 
@@ -113,8 +77,8 @@ Do not forget to give the user a chance to cancel the order.
 
 Voice commands | Actions
 ----------------- | --------
-Cancel | _If the value of the variable:_ `{OrderStep}` is not equal to "0"
-Forget it | _Set the value of the variable:_ `{OrderStep}` = "0"
+Cancel | _If the value of the variable:_ `{IsOrderSet}` equals "Yes"
+Forget it | _Set the value of the variable:_ `{IsOrderSet}` = "No"
 Cancel Order | _Say:_ "Order canceled"
 
 The logic of the commands can be more complex and more flexible.

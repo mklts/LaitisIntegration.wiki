@@ -17,7 +17,7 @@
 `12` | IfWebsiteSelected | Условие, Если открыт веб-сайт | `string` Часть ссылки
 `13` | MouseButton | Нажать кнопку мыши | <a href="https://msdn.microsoft.com/ru-ru/library/system.windows.input.mousebutton(v=vs.110).aspx">`System.Windows.Input.MouseButton`</a> Кнопка мыши<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ButtonAction.cs">`ButtonAction`</a> Тип нажатия кнопки
 `14` | HttpWebRequest | Отправить HTTP запрос | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/HttpWebRequestMethod.cs">`HttpWebRequestMethod`</a> Тип HTTP запроса<br/> `string` Ссылка
-`15` | SetUserVariable | Задать значение пользовательской переменной | `string` Имя переменной<br/> `string` Значение
+`15` | SetVariableValue | Задать значение пользовательской переменной | `string` Имя переменной<br/> `string` Значение<br/><a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ArithmeticOperation.cs">`ArithmeticOperation`</a> Арифметическая операция (может быть пустой)<br/> `string` операнд (пустой, если операция пуста)
 `16` | IfVariableValue | Условие, Если значение переменной равно | `string` Имя переменной<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/VariableOperator.cs">`VariableOperator`</a> Тип сравнения<br/> `string` Значение
 `17` | IfWebsiteNavValue | Условие, Если навигация на веб-сайта сфокусирована на элементе с селектором | `string` CSS селектор
 `18` | ShowWindow | Показать/Спрятать/Свернуть/Развернуть главное окно процесса | `string` Имя процесса<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ShowWindowCommandType.cs">`ShowWindowCommandType`</a> Тип состояния окна
@@ -29,12 +29,17 @@
 `24` | WebPagePopupOpen | Открыть маленькое окошко в углу экрана с урезанным контентом веб-сайта | `string` Ссылка<br/> `string` CSS селектор
 `25` | MouseMoveOn | Найти элемент в активном окне приложения или панели задач и навести на него курсор мыши | `string` Имя элемента<br/> `string` Название действия
 `26` | Else | Часть условного оператора, Иначе | -
-`27` | EndIf | Часть условного оператора, Конец Если | -
+`27` | EndBlock | Конец блока если и других блоков | -
 `28` | Comment | Комментарий. Ничего не делает. | `string` Комментарий
 `29` | MouseScroll | Прокрутить колесо мыши | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/MouseScrollType.cs">`MouseScrollType`</a> Тип прокрутки <br/> `int` значение
 `30` | TogglePackActivity | Вкл/Выкл коллекцию | `string` Имя коллекции<br/><a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/StateSwitchingAction.cs">`StateSwitchingAction`</a> Вкл/Выкл/Переключить
 `31` | RandomActionBlock | Начало блока случайной команды | -
 `32` | Loop | Цикл | `int` Количество выполнений
+`33` | JetAim | Прицелить курсор | `string` цифры по умолчанию(может быть пустым)
+`34` | BatchScript | Выполнить .bat скрипт | `string` скрипт
+`35` | VariableReplace | Замена в значении переменной | `string` что заменить<br/>`string` на что
+`36` | WaitNextCommand | Подождать следующую команду пользователя | `string` Название переменной, в которую надо записать фразу, сказанную пользователем
+`37` | ScheduleEvent | Запланировать событие | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ScheduleEventType.cs">`ScheduleEventType`</a> В/Через<br/>`string` Дата/Время
 
 * все типы параметров перечислений конвертируются в число, а потом в строку
 * остальные типы параметров конвертируются в строку

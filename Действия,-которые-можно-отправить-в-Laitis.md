@@ -39,8 +39,8 @@
 `34` | BatchScript | Выполнить .bat скрипт | `string` скрипт
 `35` | VariableReplace | Замена в значении переменной | `string` что заменить<br/>`string` на что
 `36` | WaitNextCommand | Подождать следующую команду пользователя | `string` Название переменной, в которую надо записать фразу, сказанную пользователем
-`37` | ScheduleEvent | Запланировать событие | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/NotificationType.cs">`NotificationType`</a> Тип<br/>`string` Текст<br/>`int` Длительность в секундах
-`38` | Notify | Показать нотификацию | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ScheduleEventType.cs">`ScheduleEventType`</a> В/Через<br/>`string` Дата/Время
+`37` | ScheduleEvent | Запланировать событие | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ScheduleEventType.cs">`ScheduleEventType`</a> В/Через<br/>`string` Дата/Время
+`38` | Notify | Показать нотификацию | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/NotificationType.cs">`NotificationType`</a> Тип<br/>`string` Текст<br/>`int` Длительность в секундах
 `39` | VoiceCommand | Вызвать команду по фразе, как будто ее сказал пользователь | `string` Фраза
 `40` | GetUrlSelectorText | Получить строку по url и css селектору | `string` URL<br/>`string` CSS селектор<br/>`string` Имя переменной
 

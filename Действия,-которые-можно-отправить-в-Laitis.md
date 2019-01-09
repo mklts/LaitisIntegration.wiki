@@ -23,7 +23,7 @@
 `18` | ShowWindow | Показать/Спрятать/Свернуть/Развернуть главное окно процесса | `string` Имя процесса<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ShowWindowCommandType.cs">`ShowWindowCommandType`</a> Тип состояния окна
 `19` | WebPageFocus | Переместить фокус на элемент на веб-странице | `string` CSS селектор
 `20` | WebPageClick | Кликнуть на элемент на веб-странице | `string` CSS селектор
-`21` | WebPageGetText | Получить текстовое значение элемента на веб-странице | `string` CSS селектор, `string` Имя переменной
+`21` | WebPageGetText | Получить текстовое значение элемента на веб-странице | `string` CSS селектор<br/> `string` Имя переменной
 `22` | WebPageNavigate | Навигация по элементам на странице или выбор элемента на странице | `string` CSS селектор<br/> <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/WebPageNavigateAction.cs">`WebPageNavigateAction`</a> Тип навигации<br/> `int` Номер элемента
 `23` | WebPageNavClick | Кликнуть на выбранный навигацией элемент на странице | `string` CSS селектор внутреннего элемента, относительно элемента, на котором навигация
 `24` | WebPagePopupOpen | Открыть маленькое окошко в углу экрана с урезанным контентом веб-сайта | `string` Ссылка<br/> `string` CSS селектор

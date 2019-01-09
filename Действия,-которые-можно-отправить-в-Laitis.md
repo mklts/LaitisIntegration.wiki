@@ -38,7 +38,7 @@
 `33` | JetAim | Прицелить курсор | `string` цифры по умолчанию(может быть пустым)
 `34` | BatchScript | Выполнить .bat скрипт | `string` скрипт
 `35` | Break | Остановка цикла | -
-`36` | WaitNextCommand | Подождать следующую команду пользователя | `string` Название переменной, в которую надо записать фразу, сказанную пользователем
+`36` | WaitNextCommand | Подождать следующую фразу пользователя | `string` Название переменной, в которую надо записать фразу, сказанную пользователем
 `37` | ScheduleEvent | Запланировать событие | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/ScheduleEventType.cs">`ScheduleEventType`</a> В/Через<br/>`string` Дата/Время
 `38` | Notify | Показать нотификацию | <a href="https://github.com/Mikolaytis/LaitisIntegration/blob/master/Laitis.Contracts/Enums/NotificationType.cs">`NotificationType`</a> Тип<br/>`string` Текст<br/>`int` Длительность в секундах
 `39` | VoiceCommand | Вызвать команду по фразе, как будто ее сказал пользователь | `string` Фраза
